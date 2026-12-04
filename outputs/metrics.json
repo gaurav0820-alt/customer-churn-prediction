@@ -1,0 +1,21 @@
+{
+  "best_model": "Logistic Regression",
+  "cv_roc_auc": {
+    "Logistic Regression": 0.8457473268167627,
+    "Random Forest": 0.845142793436213,
+    "Gradient Boosting": 0.8451244454705161
+  },
+  "test_roc_auc": 0.842,
+  "test_f1_churn": 0.6275,
+  "threshold": 0.601,
+  "recall_churn": 0.7139,
+  "precision_churn": 0.5597,
+  "churners_captured_in_top20pct": 0.492,
+  "top_drivers": [
+    "tenure",
+    "Contract_Two year",
+    "InternetService_Fiber optic",
+    "Contract_Month-to-month",
+    "InternetService_DSL"
+  ]
+}
